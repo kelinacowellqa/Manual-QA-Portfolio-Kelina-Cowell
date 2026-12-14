@@ -161,6 +161,75 @@
     text-decoration:underline;
   }
 
+
+  /* Clickable QA evidence; keep the original images and clip accessible. */
+  .bug-evidence-scroll{
+    overflow-x:auto;
+    max-width:100%;
+    margin:12px 0;
+  }
+  .bug-evidence-scroll:focus-visible{
+    outline:2px solid #00fff0;
+    outline-offset:3px;
+  }
+  .bug-evidence-table{
+    min-width:540px;
+    margin:0;
+  }
+  .bug-evidence-table th:last-child,
+  .bug-evidence-table td:last-child{
+    width:176px;
+    text-align:center;
+    vertical-align:middle;
+  }
+  .evidence-thumb{
+    position:relative;
+    display:inline-block;
+    width:160px;
+    max-width:100%;
+    vertical-align:middle;
+    border:1px solid rgba(0,255,240,.35);
+    border-radius:8px;
+    line-height:0;
+    overflow:hidden;
+    background:#0b1013;
+  }
+  .evidence-thumb img{
+    display:block;
+    width:100%;
+    aspect-ratio:16 / 9;
+    object-fit:contain;
+    border-radius:0;
+    transform:none;
+  }
+  .evidence-thumb:hover,
+  .evidence-thumb:focus-visible{
+    outline:2px solid #00fff0;
+    outline-offset:2px;
+  }
+  .evidence-thumb .play-badge{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    display:grid;
+    place-items:center;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:rgba(0,0,0,.82);
+    border:1px solid #e5ffff;
+    color:#fff;
+    font-size:18px;
+    line-height:1;
+    pointer-events:none;
+  }
+  @media (max-width:640px){
+    .bug-evidence-table th:last-child,
+    .bug-evidence-table td:last-child{width:124px}
+    .evidence-thumb{width:112px}
+  }
+
   .service-card{
     background:var(--panel);
     border:1px solid var(--line);
@@ -455,7 +524,8 @@ Feedback received from the developer following this QA pass:
 
 <h2 id="bugs-logged">🐞 Bugs Logged</h2>
 
-<table class="table-compare">
+<div class="bug-evidence-scroll" role="region" aria-labelledby="bugs-logged" tabindex="0">
+<table class="table-compare bug-evidence-table">
   <thead>
     <tr>
       <th>ID</th>
@@ -473,8 +543,8 @@ Feedback received from the developer following this QA pass:
       <td>High</td>
       <td>Consistent</td>
       <td>
-        <a href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" target="_blank" rel="noopener noreferrer">
-          Screenshot: Controls overlay shows gears but no explanation
+        <a class="evidence-thumb" href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" target="_blank" rel="noopener noreferrer" title="View screenshot: control overlay lists P/R/N/D without explaining gears">
+          <img src="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" alt="View screenshot: control overlay lists P/R/N/D without explaining gears" width="160" height="90" loading="lazy" decoding="async">
         </a>
       </td>
     </tr>
@@ -485,8 +555,9 @@ Feedback received from the developer following this QA pass:
       <td>High</td>
       <td>Consistent</td>
       <td>
-        <a href="https://youtu.be/V4jT9UVkRQg" target="_blank" rel="noopener noreferrer">
-          Clip: 00:15, pressing R to reverse does not change gear and remains on D
+        <a class="evidence-thumb evidence-video" href="https://youtu.be/V4jT9UVkRQg" target="_blank" rel="noopener noreferrer" title="Watch clip: Reverse input leaves gear in Drive at 00:15">
+          <img src="https://i.ytimg.com/vi/V4jT9UVkRQg/mqdefault.jpg" alt="Watch clip: Reverse input leaves gear in Drive at 00:15" width="160" height="90" loading="lazy" decoding="async">
+          <span class="play-badge" aria-hidden="true">▶</span>
         </a>
       </td>
     </tr>
@@ -497,8 +568,8 @@ Feedback received from the developer following this QA pass:
       <td>High</td>
       <td>Consistent</td>
       <td>
-        <a href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" target="_blank" rel="noopener noreferrer">
-          Screenshot: Control overlay displayed with no guidance on how to initiate movement
+        <a class="evidence-thumb" href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" target="_blank" rel="noopener noreferrer" title="View screenshot: control overlay lacks movement initiation guidance">
+          <img src="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" alt="View screenshot: control overlay lacks movement initiation guidance" width="160" height="90" loading="lazy" decoding="async">
         </a>
       </td>
     </tr>
@@ -509,14 +580,15 @@ Feedback received from the developer following this QA pass:
       <td>High</td>
       <td>Consistent</td>
       <td>
-        <a href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" target="_blank" rel="noopener noreferrer">
-          Screenshot: Controls overlay missing steering input
+        <a class="evidence-thumb" href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" target="_blank" rel="noopener noreferrer" title="View screenshot: steering controls missing from overlay">
+          <img src="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/eod_onboarding_controls_overlay_missing_steering_and_gear_explanation.png" alt="View screenshot: steering controls missing from overlay" width="160" height="90" loading="lazy" decoding="async">
         </a>
       </td>
     </tr>
 
   </tbody>
 </table>
+</div>
 
    <p class="method-note bug-log-note">
   Full bug log with repro steps, expected vs actual, severity, and notes:
