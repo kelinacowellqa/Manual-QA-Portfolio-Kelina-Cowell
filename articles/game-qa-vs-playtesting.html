@@ -154,7 +154,7 @@ supporting verification.</p>
 <p>Both are valuable. Understanding their different objectives can help
 you decide where to spend your time and budget, without replacing the
 community feedback you already receive.</p>
-<nav class="article-toc" aria-label="Guide contents"><h2>Jump to a section</h2><ol><li><a href="#comparison">Game QA vs Playtesting at a Glance</a></li><li><a href="#what-is-playtesting">What Is Playtesting?</a></li><li><a href="#what-is-game-qa">What Is Game QA Testing?</a></li><li><a href="#testing-systems">How Playtesting and Functional Game QA Test the Same Systems</a></li><li><a href="#farming-example">Example 1: Farming and Progression in an Indie Game</a></li><li><a href="#tutorial-example">Example 2: Vehicle Tutorial, Onboarding and Player Guidance</a></li><li><a href="#mobile-controls-example">Example 3: Android Touch Controls and Input Stability</a></li><li><a href="#regression-example">Example 4: A Bug Fix That Introduces a Regression</a></li><li><a href="#playtesting-limitations">What Can Informal Community Playtesting Miss?</a></li><li><a href="#qa-limitations">What Can Game QA Miss?</a></li><li><a href="#alpha-beta-closed-testing">Alpha, Beta and Google Play Closed Testing: QA or Playtesting?</a></li><li><a href="#can-playtesters-do-qa">Can Playtesters Also Perform Game QA?</a></li><li><a href="#qa-deliverables">What Should You Expect From a Game QA Tester?</a></li><li><a href="#do-solo-developers-need-both">Do Solo Developers Need Both QA and Playtesting?</a></li><li><a href="#limited-budget">Game QA on a Limited Budget for Solo Developers</a></li><li><a href="#hire-or-recruit">Should You Hire a Game QA Tester or Recruit More Playtesters?</a></li><li><a href="#faq">Game QA vs Playtesting FAQ</a></li><li><a href="#indie-game-qa-services">Independent Game QA for Solo Developers and Small Indie Teams</a></li></ol></nav><section class="demo-section" aria-labelledby="comparison"><h2 id="comparison">Game QA vs Playtesting at a
+<nav class="article-toc" aria-label="Guide contents"><h2>Jump to a section</h2><ol><li><a href="#comparison">Game QA vs Playtesting at a Glance</a></li><li><a href="#what-is-playtesting">What Is Playtesting?</a></li><li><a href="#what-is-game-qa">What Is Game QA Testing?</a></li><li><a href="#testing-systems">How Playtesting and Functional Game QA Test the Same Systems</a></li><li><a href="#farming-example">Example 1: Farming and Progression in an Indie Game</a></li><li><a href="#tutorial-example">Example 2: Vehicle Tutorial, Onboarding and Player Guidance</a></li><li><a href="#mobile-controls-example">Example 3: Android Touch Controls and Input Stability</a></li><li><a href="#regression-example">Example 4: A Bug Fix That Introduces a Regression</a></li><li><a href="#playtesting-limitations">What Can Informal Community Playtesting Miss?</a></li><li><a href="#qa-limitations">What Can Game QA Miss?</a></li><li><a href="#alpha-beta-closed-testing">Alpha, Beta and Google Play Closed Testing: QA or Playtesting?</a></li><li><a href="#can-playtesters-do-qa">Can Playtesters Replace a Dedicated Game QA Tester?</a></li><li><a href="#qa-deliverables">What Should You Expect From a Game QA Tester?</a></li><li><a href="#do-solo-developers-need-both">Do Solo Developers Need Both QA and Playtesting?</a></li><li><a href="#limited-budget">Game QA on a Limited Budget for Solo Developers</a></li><li><a href="#hire-or-recruit">Should You Hire a Game QA Tester or Recruit More Playtesters?</a></li><li><a href="#faq">Game QA vs Playtesting FAQ</a></li><li><a href="#indie-game-qa-services">Independent Game QA for Solo Developers and Small Indie Teams</a></li></ol></nav><section class="demo-section" aria-labelledby="comparison"><h2 id="comparison">Game QA vs Playtesting at a
 Glance</h2>
 <div class="table-scroll" role="region" aria-label="Game QA and playtesting at a glance" tabindex="0"><table>
 <thead>
@@ -512,28 +512,25 @@ interruptions, saves, performance and regression, alongside the
 applicable Google Play testing requirements. A professional QA pass can
 complement your closed-test group, but does not replace any required
 number of opted-in testers.</p>
-</section><section class="demo-section" aria-labelledby="can-playtesters-do-qa"><h2 id="can-playtesters-do-qa">Can Playtesters Also
-Perform Game QA?</h2>
-<p>Yes. The distinction is not necessarily about who performs the
-testing, but how the testing is conducted.</p>
-<p>A community member who follows defined testing objectives,
-investigates unexpected behaviour, records reproduction steps and
-provides supporting evidence may contribute meaningfully to Game QA.</p>
-<p>Similarly, a professional QA Tester can provide useful observations
-about gameplay enjoyment, onboarding, usability and player
-experience.</p>
-<p>The value of dedicated QA comes from applying a consistent testing
-methodology, investigating defects systematically and communicating
-findings in a way that supports development.</p>
-<p>Simply paying someone to play your game does not automatically make
-the activity structured QA.</p>
-<p>You may also be performing structured QA on your own project already.
-If you define test objectives, investigate edge cases, log results and
-retest fixes, that work counts. Independent QA can be useful when
-developer familiarity makes it difficult to replicate a first-time
-player's experience, when a problem is taking time away from
-development, or when you need additional coverage ahead of a
-release.</p>
+</section><section class="demo-section" aria-labelledby="can-playtesters-do-qa"><h2 id="can-playtesters-do-qa">Can Playtesters Replace a Dedicated Game QA Tester?</h2>
+<p>Playtesters can discover bugs and provide valuable feedback, but identifying a problem is only one part of the Game QA process.</p>
+<p>Effective Game QA requires a combination of technical understanding, analytical thinking, testing methodology and investigative skills.</p>
+<p>A dedicated Game QA Tester considers:</p>
+<ul>
+<li>How to design testing around gameplay systems and development priorities.</li>
+<li>Where defects are most likely to occur.</li>
+<li>How different gameplay systems interact.</li>
+<li>Which edge cases and unexpected player behaviours require investigation.</li>
+<li>How to isolate the conditions that trigger a defect.</li>
+<li>How to assess defect severity and player-facing impact.</li>
+<li>Which existing features may be affected by development changes.</li>
+<li>How to establish appropriate regression testing coverage.</li>
+<li>What remains untested and where potential release risks exist.</li>
+</ul>
+<p>These skills help turn individual observations into actionable findings that support development decisions.</p>
+<p>For solo developers and small indie teams, community playtesting remains an excellent source of player feedback. However, dedicated QA provides a more systematic and risk-focused approach to investigating the game's functionality.</p>
+<p>Rather than expecting playtesters to fulfil both roles, developers can benefit from combining natural player feedback with independent QA expertise.</p>
+<p>This allows playtesters to focus on experiencing the game as players, while a QA Tester focuses on investigating its behaviour, identifying defects and assessing risks that might otherwise go unnoticed.</p>
 </section><section class="demo-section" aria-labelledby="qa-deliverables"><h2 id="qa-deliverables">What Should You
 Expect From a Game QA Tester?</h2>
 <p>Depending on the agreed testing scope, a freelance Game QA Tester
