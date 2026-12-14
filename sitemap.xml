@@ -1,259 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/</loc>
-    <lastmod>2026-04-24</lastmod>
   </url>
-
   <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/</loc>
-  <lastmod>2026-04-22</lastmod>
-</url>
-
-  <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-unclear-ability-systems-break-player-understanding.html</loc>
-  <lastmod>2026-05-11</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-unclear-system-feedback-breaks-player-trust.html</loc>
-  <lastmod>2026-05-11</lastmod>
-</url>
-
-     <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/how-enemy-ai-bugs-break-player-trust.html</loc>
-  <lastmod>2026-05-11</lastmod>
-</url>
-
-   <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-players-quit-game-tutorials.html</loc>
-  <lastmod>2026-05-11</lastmod>
-</url>
-
- <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-accessibility-testing-in-qa-player-interaction.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-  <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-testing-systems-in-isolation-misses-real-bugs.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-  <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-qa-usability-vs-functional-testing.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/how-i-structure-game-qa-evidence.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/vr-comfort-testing.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell//articles/how-to-write-bug-reports.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>  
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/when-a-game-feels-hard-but-isnt-broken.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/early-build-qa-why-testing-everything-is-a-waste-of-time.html</loc>
-  <lastmod>2026-04-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/accessible-player-experiences-practitioner-course.html</loc>
-  <lastmod>2026-02-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/functional-testing-the-boring-basics-that-catch-real-bugs.html</loc>
-  <lastmod>2025-12-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/exploratory-testing-on-mobile-the-method-behind-the-chaos.html</loc>
-  <lastmod>2025-12-24</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/regression-testing-the-risk-first-checks-that-keep-releases-stable.html</loc>
-  <lastmod>2025-12-24</lastmod>
-</url>
-  
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/</loc>
+  </url>
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/contact/</loc>
-    <lastmod>2026-04-24</lastmod>
   </url>
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/education/</loc>
-    <lastmod>2026-04-24</lastmod>
   </url>
-
-  <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/platform-pc.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-   <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/strategy-management-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-   <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/card-decision-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-    <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/roguelike-systems-heavy-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-     <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/simulation-systems-based.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-    <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/input-controls-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-    <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/player-understanding-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-     <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/system-clarity-feedback-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-       <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/hotfix-regression-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-         <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/core-system-stability-game-qa.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-          <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/accessibility-inclusive-design.html</loc>
-    <lastmod>2026-05-05</lastmod>
-  </url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/cult-of-pin.html</loc>
-  <lastmod>2026-04-28</lastmod>
-</url>
-
-<url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/corpus_et_spiritus.html</loc>
-  <lastmod>2026-04-28</lastmod>
-</url>
-
-  <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/runic_tower.html</loc>
-  <lastmod>2026-04-29</lastmod>
-</url>
-
-         <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/stamperor.html</loc>
-  <lastmod>2026-05-04</lastmod>
-</url>
-
-       <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/mind-match.html</loc>
-  <lastmod>2026-05-04</lastmod>
-</url>
-
-     <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/gravitys-edge.html</loc>
-  <lastmod>2026-05-04</lastmod>
-</url>
-
-   <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/infinitavern.html</loc>
-  <lastmod>2026-05-04</lastmod>
-</url>
-
-  <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/13-bones.html</loc>
-  <lastmod>2026-05-04</lastmod>
-</url>
-
-   <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/how-many-dudes.html</loc>
-  <lastmod>2026-05-04</lastmod>
-</url>
-
-     <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/echoes-of-delivery.html</loc>
-  <lastmod>2026-05-05</lastmod>
-</url>
-
-      <url>
-  <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/undertaker.html#bugs-logged</loc>
-  <lastmod>2026-05-08</lastmod>
-</url>
-
-  <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/</loc>
-    <lastmod>2026-04-18</lastmod>
-  </url>
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/battletoads/</loc>
-    <lastmod>2026-04-18</lastmod>
   </url>
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/chefs-shift/</loc>
-    <lastmod>2026-04-18</lastmod>
   </url>
-
-  <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/oxenfree/</loc>
-    <lastmod>2026-04-18</lastmod>
-  </url>
-
-  <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/powerwash-simulator/</loc>
-    <lastmod>2026-04-18</lastmod>
-  </url>
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/rebel-racing/</loc>
-    <lastmod>2026-04-18</lastmod>
   </url>
-
-  <url>
-    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/recompile/</loc>
-    <lastmod>2026-04-18</lastmod>
-  </url>
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/shadow-point/</loc>
-    <lastmod>2026-04-18</lastmod>
   </url>
-
   <url>
     <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/projects/sworn/</loc>
-    <lastmod>2026-04-18</lastmod>
   </url>
-
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/accessible-player-experiences-practitioner-course.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/early-build-qa-why-testing-everything-is-a-waste-of-time.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/exploratory-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/functional-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-accessibility-testing-in-qa-player-interaction.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-accessibility-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-qa-design-analysis.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-qa-testing-methods.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/game-qa-usability-vs-functional-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/how-enemy-ai-bugs-break-player-trust.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/how-i-structure-game-qa-evidence.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/how-to-write-bug-reports.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/regression-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/vr-comfort-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/vr-game-qa-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/when-a-game-feels-hard-but-isnt-broken.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-players-quit-game-tutorials.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-testing-systems-in-isolation-misses-real-bugs.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-unclear-ability-systems-break-player-understanding.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/articles/why-unclear-system-feedback-breaks-player-trust.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/accessibility-inclusive-design.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/action-exploration.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/card-decision-game-qa.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/enemy-ai-combat-state-integrity.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/onboarding-tutorialisation.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/platform-pc.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/player-understanding-game-qa.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/roguelike-systems-heavy-game-qa.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/simulation-systems-based.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/strategy-management-game-qa.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/system-clarity-feedback-game-qa.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/systems-state-integrity.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/13-bones.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/corpus_et_spiritus.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/cult-of-pin.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/echoes-of-delivery.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/gravitys-edge.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/grimwood-hex.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/how-many-dudes.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/infinitavern.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/mind-match.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/runic_tower.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/stamperor.html</loc>
+  </url>
+  <url>
+    <loc>https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/exploratory-qa-live-testing/demos-alphas-betas/undertaker.html</loc>
+  </url>
 </urlset>
