@@ -270,6 +270,70 @@
 .service-card.hero-copy .lead{
   margin-bottom:20px;
 }
+  /* Match the artwork testimonials on the main portfolio. */
+  .testimonial-card{
+    position:relative;
+    margin:18px 0 28px;
+  }
+  .testimonial-image{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    border-radius:14px;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);
+  }
+  .testimonial-text{
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip-path:inset(50%);
+    white-space:nowrap;
+    border:0;
+  }
+  .testimonial-quote{
+    margin:0;
+    padding:14px 18px;
+    border-left:3px solid #00fff0;
+    background:rgba(0,255,240,.04);
+    color:#cfd6dd;
+    font-size:1.05rem;
+    line-height:1.75;
+    font-style:italic;
+    border-radius:10px;
+  }
+  .testimonial-quote p:last-child{margin-bottom:0 !important}
+  .testimonial-author{
+    margin:14px 0 0 !important;
+    color:#00fff0;
+    font-weight:700;
+    text-align:right;
+  }
+  @media (max-width:640px){
+    .testimonial-image{display:none}
+    .testimonial-card{
+      padding:16px;
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:14px;
+    }
+    .testimonial-text{
+      position:static;
+      width:auto;
+      height:auto;
+      padding:0;
+      margin:0;
+      overflow:visible;
+      clip-path:none;
+      white-space:normal;
+      border:0;
+    }
+    .testimonial-quote{padding:12px 14px;font-size:1rem}
+    .testimonial-author{text-align:left}
+  }
 </style>
 
   <script data-goatcounter="https://kelina.goatcounter.com/count"
@@ -555,21 +619,30 @@ Findings are based on direct testing and supported by reproducible behaviour and
 
 <hr>
 
-<h2>💬 Developer Feedback</h2>
+<section aria-labelledby="developer-feedback">
+  <h2 id="developer-feedback">💬 Developer Feedback</h2>
 
-<p class="method-note">
-Feedback received from the developer following this QA pass:
-</p>
+  <div class="testimonial-card">
+    <img
+      src="cultofpin_devfeedback.png"
+      class="testimonial-image"
+      alt=""
+      width="1671"
+      height="941"
+      loading="lazy"
+      decoding="async"
+    >
 
-<blockquote>
-  “This is top tier professional level feedback. The formatting and presentation is as good (if not better) than QA analysis I’ve worked with before from major companies, and I’ve been doing this for over a decade.
-  <br><br>
-  You’re absolutely spot on about the colours, and this will drive improvements to information clarity.
-  <br><br>
-  I would absolutely love to run future builds past you again, and I’d be more comfortable paying for this level of testing.”
-  <br><br>
-  — <em>Kenny, kennymakesgames (Developer, Cult of PiN)</em>
-</blockquote>
+    <div class="testimonial-text">
+      <blockquote class="testimonial-quote">
+        <p>“This is top tier professional level feedback. The formatting and presentation is as good (if not better) than QA analysis I’ve worked with before from major companies, and I’ve been doing this for over a decade.</p>
+        <p>You’re absolutely spot on about the colours, and this will drive improvements to information clarity.</p>
+        <p>I would absolutely love to run future builds past you again, and I’d be more comfortable paying for this level of testing.”</p>
+      </blockquote>
+      <p class="testimonial-author">— Kenny, kennymakesgames (Developer, Cult of PiN)</p>
+    </div>
+  </div>
+</section>
 
     <hr>
 
