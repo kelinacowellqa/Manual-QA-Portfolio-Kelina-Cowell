@@ -107,6 +107,12 @@
   #steam-demo-qa-services{margin-top:.5rem}
   .site-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
   .site-nav .cta-btn[aria-current="page"]{background:var(--teal,#00fff0);color:var(--bg,#0b0f14)}
+  .faq-accordion details{margin:10px 0;padding:12px 14px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:rgba(255,255,255,.03)}
+  .faq-accordion summary{cursor:pointer;font-weight:800;font-size:1.2rem;color:var(--teal,#00fff0);line-height:1.4;margin-bottom:6px}
+  .faq-accordion summary:hover{text-decoration:underline}
+  .faq-accordion summary:focus-visible{outline:2px solid var(--teal,#00fff0);outline-offset:4px;border-radius:2px}
+  .faq-answer{margin-top:10px;opacity:.95}
+  .faq-answer p{margin:0}
   @media(max-width:680px){.article-toc ol{columns:1}.demo-checklist label{padding:10px}.demo-article h1{overflow-wrap:break-word}}
   @media print{body{background:white!important;color:black!important}.site-nav,.article-toc,.back-link,.bottom-links{display:none!important}.demo-article h1,.demo-article h2,.demo-article a{color:black!important}.demo-section{break-inside:auto;border-color:#aaa}.demo-checklist label{border-color:#bbb;break-inside:avoid}.demo-article th,.demo-article td{border-color:#aaa}}
 </style>
@@ -136,7 +142,7 @@
 <p>As a developer, you already know how your game is supposed to work. That knowledge can make it difficult to recognise problems a first-time player encounters.</p>
 <p>Through my ongoing QA work on <a href="https://kelinacowellqa.github.io/Game-QA-Portfolio/grove-bound.html">Grove Bound</a> and my credited Development QA contribution to <a href="https://kelinacowellqa.github.io/Game-QA-Portfolio/Nothing-Strange-Here.html">Nothing Strange Here's June 2026 Steam Next Fest demo</a>, I've seen how valuable independent testing can be during demo preparation.</p>
 <p>I've put together this practical Steam demo QA checklist specifically for solo developers and small indie studios preparing for Steam Next Fest, a public demo or a game release. It covers the areas I prioritise during pre-release game QA testing, with examples from my own work.</p>
-<nav class="article-toc" aria-label="Steam demo QA checklist contents"><h2>Jump to a checklist section</h2><ol><li><a href="#installation-launch">Steam Demo Installation, Launch and Build Validation</a></li><li><a href="#onboarding">First-Time Player Experience and Onboarding</a></li><li><a href="#gameplay-systems">Gameplay Mechanics and System Interaction Testing</a></li><li><a href="#progression-softlocks">Quest Progression, Softlocks and Recovery</a></li><li><a href="#save-load">Save, Load and Progress Persistence</a></li><li><a href="#controls-ui">PC Controls, Input and User Interface Testing</a></li><li><a href="#accessibility">Game Accessibility and Readability</a></li><li><a href="#performance">Performance and Stability Testing</a></li><li><a href="#demo-ending">Demo Ending and Steam Integration</a></li><li><a href="#regression-release">Regression Testing and Final Release Checks</a></li></ol><p class="hint">Tick the boxes as you test. Your selections are temporary and are not saved after leaving the page.</p></nav>
+<nav class="article-toc" aria-label="Steam demo QA checklist contents"><h2>Jump to a checklist section</h2><ol><li><a href="#installation-launch">Steam Demo Installation, Launch and Build Validation</a></li><li><a href="#onboarding">First-Time Player Experience and Onboarding</a></li><li><a href="#gameplay-systems">Gameplay Mechanics and System Interaction Testing</a></li><li><a href="#progression-softlocks">Quest Progression, Softlocks and Recovery</a></li><li><a href="#save-load">Save, Load and Progress Persistence</a></li><li><a href="#controls-ui">PC Controls, Input and User Interface Testing</a></li><li><a href="#accessibility">Game Accessibility and Readability</a></li><li><a href="#performance">Performance and Stability Testing</a></li><li><a href="#demo-ending">Demo Ending and Steam Integration</a></li><li><a href="#regression-release">Regression Testing and Final Release Checks</a></li><li><a href="#faq">Steam Demo QA Testing FAQ</a></li></ol><p class="hint">Tick the boxes as you test. Your selections are temporary and are not saved after leaving the page.</p></nav>
 <section class="demo-section" aria-labelledby="steam-build-review">
 <h2 id="steam-build-review">Does Steam Test Your Demo for Bugs?</h2>
 <p>Steam's build review is not a replacement for game QA.</p>
@@ -362,6 +368,64 @@
 <p>Whether you're preparing for Steam Next Fest, releasing your first demo or testing an update, you can find my focused demo testing, release-readiness and ongoing QA packages on my services page.</p>
 <p><strong><a href="https://kelinacowellqa.github.io/freelance-game-qa-services.html">Explore my Steam demo QA testing services and pricing</a></strong></p>
 <p><a href="https://kelinacowellqa.github.io/Game-QA-Portfolio.html">View my Game QA portfolio, case studies and developer testimonials</a></p>
+</section>
+<section class="demo-section section faq-accordion" aria-labelledby="faq">
+<h2 id="faq">Steam Demo QA Testing FAQ</h2>
+  <details>
+    <summary>What should I test before releasing a Steam demo?</summary>
+    <div class="faq-answer">
+      <p>Start with installation and launch, onboarding, core gameplay, progression, save/load, controls, accessibility, stability and the demo ending. Test the entire intended player journey from a fresh install, including unexpected actions and recovery from failure. Then check the final public Steam build.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>When should I start QA testing for Steam Next Fest?</summary>
+    <div class="faq-answer">
+      <p>Start during development, as soon as the main gameplay loop and progression are testable. Allow time for a focused pre-release QA pass, bug fixes and regression testing before your demo build review deadline. Check the <a href="https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest">Steam Next Fest documentation</a> for the deadlines of your specific event.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Does Steam build review replace game QA testing?</summary>
+    <div class="faq-answer">
+      <p>No. Steam's build review checks that the submitted game runs and includes the features described on its store page. It does not provide comprehensive game QA. Developers still need to test gameplay systems, progression, stability, usability and updated builds.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How long does Steam demo QA testing take?</summary>
+    <div class="faq-answer">
+      <p>The time depends on the length and complexity of the demo, the number of supported inputs and systems, and how many builds need retesting. A short demo might benefit from a focused one-day pass; a more complex demo may require several testing sessions and a separate regression pass. Agree the scope and priorities before testing begins.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What is the difference between game QA and playtesting?</summary>
+    <div class="faq-answer">
+      <p>Game QA systematically investigates and documents functional defects, progression blockers, system interactions and release risks. Playtesting typically gathers feedback on how players experience the game, such as enjoyment, difficulty or pacing. Both can provide useful information, but structured QA also gives developers reproducible steps, supporting evidence and fix verification.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What bugs should indie developers fix before a demo release?</summary>
+    <div class="faq-answer">
+      <p>Prioritise crashes, launch failures, save corruption, progression blockers and broken core mechanics. Also address unclear onboarding or controls when they prevent players from progressing. Assess each issue by player impact, frequency and available recovery options rather than treating every defect equally.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How much does Steam demo QA testing cost?</summary>
+    <div class="faq-answer">
+      <p>My introductory rates for focused Game QA testing are £60–£120 per day, and a typical release-readiness project costs £150–£400. Pricing depends on the size of the demo, testing depth, number of builds and reporting requirements. See my <a href="https://kelinacowellqa.github.io/freelance-game-qa-services.html">freelance Game QA services and pricing</a> for the available packages and full details.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I hire a freelance Game QA tester for a Steam demo?</summary>
+    <div class="faq-answer">
+      <p>Yes. Independent QA is useful for solo developers and small indie studios that need structured testing without hiring a full-time tester. My Steam demo QA experience includes <a href="https://kelinacowellqa.github.io/Game-QA-Portfolio/grove-bound.html">Grove Bound</a> and <a href="https://kelinacowellqa.github.io/Game-QA-Portfolio/Nothing-Strange-Here.html">Nothing Strange Here</a>. I agree testing priorities with the developer and provide structured reports with reproduction steps, evidence, player impact and the scope covered.</p>
+    </div>
+  </details>
 </section>
 </article>
 <hr>
