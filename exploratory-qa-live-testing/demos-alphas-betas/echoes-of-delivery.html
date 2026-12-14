@@ -251,6 +251,71 @@
   .service-card.hero-copy .lead{
     margin-bottom:20px;
   }
+
+  /* Match the artwork testimonials on the main portfolio. */
+  .testimonial-card{
+    position:relative;
+    margin:18px 0 28px;
+  }
+  .testimonial-image{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:auto;
+    border-radius:14px;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);
+  }
+  .testimonial-text{
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip-path:inset(50%);
+    white-space:nowrap;
+    border:0;
+  }
+  .testimonial-quote{
+    margin:0;
+    padding:14px 18px;
+    border-left:3px solid #00fff0;
+    background:rgba(0,255,240,.04);
+    color:#cfd6dd;
+    font-size:1.05rem;
+    line-height:1.75;
+    font-style:italic;
+    border-radius:10px;
+  }
+  .testimonial-quote p:last-child{margin-bottom:0 !important}
+  .testimonial-author{
+    margin:14px 0 0 !important;
+    color:#00fff0;
+    font-weight:700;
+    text-align:right;
+  }
+  @media (max-width:640px){
+    .testimonial-image{display:none}
+    .testimonial-card{
+      padding:16px;
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:14px;
+    }
+    .testimonial-text{
+      position:static;
+      width:auto;
+      height:auto;
+      padding:0;
+      margin:0;
+      overflow:visible;
+      clip-path:none;
+      white-space:normal;
+      border:0;
+    }
+    .testimonial-quote{padding:12px 14px;font-size:1rem}
+    .testimonial-author{text-align:left}
+  }
 </style>
 
   <script data-goatcounter="https://kelina.goatcounter.com/count"
@@ -502,24 +567,32 @@
     
 <hr>
 
-    <h2>💬 Developer Feedback</h2>
+<section aria-labelledby="developer-feedback">
+  <h2 id="developer-feedback">💬 Developer Feedback</h2>
 
-<p class="method-note">
-Feedback received from the developer following this QA pass:
-</p>
+  <div class="testimonial-card">
+    <img
+      src="echoesofdelivery_devfeedback.png"
+      class="testimonial-image"
+      alt=""
+      width="1672"
+      height="941"
+      loading="lazy"
+      decoding="async"
+    >
 
-<blockquote>
-  “Thank you for taking the time to go through Echoes of Delivery and for putting together such a detailed, well-structured QA report - I really appreciate it.
-  <br><br>
-  Your observations about the onboarding - especially the driving mechanics, input clarity, and lack of feedback - are very helpful. The issue with the gear not switching to Reverse and blocking progression is something I’ll prioritise investigating.
-  <br><br>
-  I agree that the current tutorial relies too much on trial and error, and your notes clearly show where player guidance needs improvement. I’ll use your write-up as a reference while refining the onboarding flow and fixing the input-related issues.
-  <br><br>
-  Thanks again for the thorough testing and clear documentation - it’s genuinely valuable for the development process!”
-  <br><br>
-  — <em>Markov (Developer, Innervision Studio)</em>
-</blockquote>
-    
+    <div class="testimonial-text">
+      <blockquote class="testimonial-quote">
+        <p>“Thank you for taking the time to go through Echoes of Delivery and for putting together such a detailed, well-structured QA report - I really appreciate it.</p>
+        <p>Your observations about the onboarding - especially the driving mechanics, input clarity, and lack of feedback - are very helpful. The issue with the gear not switching to Reverse and blocking progression is something I’ll prioritise investigating.</p>
+        <p>I agree that the current tutorial relies too much on trial and error, and your notes clearly show where player guidance needs improvement. I’ll use your write-up as a reference while refining the onboarding flow and fixing the input-related issues.</p>
+        <p>Thanks again for the thorough testing and clear documentation - it’s genuinely valuable for the development process!”</p>
+      </blockquote>
+      <p class="testimonial-author">— Markov (Developer, Innervision Studio)</p>
+    </div>
+  </div>
+</section>
+
     <hr>
 
 <h2 id="bugs-logged">🐞 Bugs Logged</h2>
