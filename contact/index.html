@@ -41,51 +41,50 @@
 
     .banner{ display:block; max-width:100%; height:auto; border-radius:16px; margin:18px auto 0; }
 
-   /* Two columns: wider right column + no bottom gap */
+    /* Independent columns keep the artwork from extending the page. */
 .contact-grid{
   display:grid;
-  grid-template-columns: minmax(0,1fr) minmax(0,460px);
-  grid-template-areas: "enquiry help" "routes artwork";
-  column-gap: 28px;
-  row-gap: 0;
-  align-items: start;
-  margin-top: 10px;
-  margin-bottom: -2px;               /* pulls content onto the hr */
+  grid-template-columns:minmax(0,1fr) minmax(0,460px);
+  column-gap:28px;
+  align-items:stretch;
+  margin:10px 0 0;
 }
-
-.contact-enquiry{grid-area:enquiry;min-width:0;}
-.contact-help{grid-area:help;min-width:0;}
-.contact-routes{grid-area:routes;min-width:0;}
-
-/* Right column stage */
+.contact-copy,.contact-support{min-width:0;}
+.contact-copy{display:flex;flex-direction:column;}
+.contact-routes ul{margin-bottom:0;}
+.contact-routes li:last-child{margin-bottom:0;}
+.contact-support{display:flex;flex-direction:column;}
 .contact-side{
-  grid-area:artwork;
-  align-self:end;
-  display:flex;
-  align-items:flex-end;
-  justify-content:center;
-  padding: 0;
+  flex:1 1 0;
+  min-height:0;
+  position:relative;
+  margin-top:12px;
 }
-
-/* Bigger character + force it to kiss the hr */
 .contact-side img{
-  width: 100%;
-  max-width: 420px;                  /* bigger image */
-  height: auto;
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:420px;
+  height:100%;
   display:block;
-  margin: 0 0 -3px 0;                /* pushes feet onto the hr */
+  object-fit:contain;
+  object-position:center bottom;
 }
+hr{margin-top:0;}
 
-/* Make sure the hr isn't adding extra spacing */
-hr{
-  margin-top: 0;
-}
-
-/* Mobile: stack */
-@media (max-width: 900px){
-  .contact-grid{ grid-template-columns: minmax(0,1fr); grid-template-areas:"enquiry" "help" "routes" "artwork"; margin-bottom: 0; }
-  .contact-side{ justify-content:flex-start; }
-  .contact-side img{ max-width: 340px; margin-bottom: 0; }
+@media (max-width:900px){
+  .contact-grid{
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"enquiry" "help" "routes" "artwork";
+  }
+  .contact-copy,.contact-support{display:contents;}
+  .contact-enquiry{grid-area:enquiry;}
+  .contact-help{grid-area:help;}
+  .contact-routes{grid-area:routes;}
+  .contact-side{grid-area:artwork;display:flex;justify-content:center;}
+  .contact-side img{position:static;transform:none;max-width:340px;height:auto;}
 }
 
     .service-card{
@@ -253,6 +252,7 @@ hr{
 
       <section class="contact-lower" aria-label="Enquiry guidance and portfolio links">
         <div class="contact-grid">
+          <div class="contact-copy">
             <section class="contact-enquiry" aria-labelledby="enquiry-title">
               <h2 id="enquiry-title">What to Include in a QA Enquiry</h2>
               <p>A few details about your game help me recommend the right testing approach:</p>
@@ -266,12 +266,6 @@ hr{
               <p>You don't need to have a formal test plan ready. We can discuss the scope together.</p>
             </section>
 
-            <section class="contact-help" aria-labelledby="help-title">
-              <h2 id="help-title">What I Can Help With</h2>
-              <p>Functional, exploratory and regression testing, gameplay and progression issues, onboarding, accessibility, and reproducible bug reports with supporting evidence.</p>
-              <a href="https://kelinacowellqa.github.io/freelance-game-qa-services.html">Explore my full Game QA services and pricing</a>
-            </section>
-
             <section class="contact-routes" aria-labelledby="routes-title">
               <h2 id="routes-title">Explore My Game QA Work</h2>
               <ul>
@@ -282,9 +276,17 @@ hr{
               </ul>
             </section>
 
+          </div>
+          <div class="contact-support">
+            <section class="contact-help" aria-labelledby="help-title">
+              <h2 id="help-title">What I Can Help With</h2>
+              <p>Functional, exploratory and regression testing, gameplay and progression issues, onboarding, accessibility, and reproducible bug reports with supporting evidence.</p>
+              <a href="https://kelinacowellqa.github.io/freelance-game-qa-services.html">Explore my full Game QA services and pricing</a>
+            </section>
           <aside class="contact-side" aria-hidden="true">
             <img src="../assets/img/kelina-cowell-qa-tester-goodbye-hello.png" alt="" loading="lazy" decoding="async">
           </aside>
+          </div>
         </div>
       </section>
     </section>
