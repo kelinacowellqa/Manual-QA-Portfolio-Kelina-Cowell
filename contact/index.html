@@ -44,15 +44,23 @@
    /* Two columns: wider right column + no bottom gap */
 .contact-grid{
   display:grid;
-  grid-template-columns: 1fr 460px;   /* bigger right column */
-  gap: 28px;
-  align-items: stretch;
+  grid-template-columns: minmax(0,1fr) minmax(0,460px);
+  grid-template-areas: "enquiry help" "routes artwork";
+  column-gap: 28px;
+  row-gap: 0;
+  align-items: start;
   margin-top: 10px;
   margin-bottom: -2px;               /* pulls content onto the hr */
 }
 
+.contact-enquiry{grid-area:enquiry;min-width:0;}
+.contact-help{grid-area:help;min-width:0;}
+.contact-routes{grid-area:routes;min-width:0;}
+
 /* Right column stage */
 .contact-side{
+  grid-area:artwork;
+  align-self:end;
   display:flex;
   align-items:flex-end;
   justify-content:center;
@@ -75,7 +83,7 @@ hr{
 
 /* Mobile: stack */
 @media (max-width: 900px){
-  .contact-grid{ grid-template-columns: 1fr; margin-bottom: 0; }
+  .contact-grid{ grid-template-columns: minmax(0,1fr); grid-template-areas:"enquiry" "help" "routes" "artwork"; margin-bottom: 0; }
   .contact-side{ justify-content:flex-start; }
   .contact-side img{ max-width: 340px; margin-bottom: 0; }
 }
@@ -160,7 +168,6 @@ hr{
     .contact-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
     .contact-detail-grid > div{display:flex;flex-direction:column;gap:5px;min-width:0}
     .contact-detail-grid a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
-    .contact-main{min-width:0}
     @media(max-width:700px){
       .contact-options,.contact-detail-grid{grid-template-columns:1fr}
       .contact-option,.contact-details{padding:16px}
@@ -246,8 +253,7 @@ hr{
 
       <section class="contact-lower" aria-label="Enquiry guidance and portfolio links">
         <div class="contact-grid">
-          <div class="contact-main">
-            <section aria-labelledby="enquiry-title">
+            <section class="contact-enquiry" aria-labelledby="enquiry-title">
               <h2 id="enquiry-title">What to Include in a QA Enquiry</h2>
               <p>A few details about your game help me recommend the right testing approach:</p>
               <ul>
@@ -260,13 +266,13 @@ hr{
               <p>You don't need to have a formal test plan ready. We can discuss the scope together.</p>
             </section>
 
-            <section aria-labelledby="help-title">
+            <section class="contact-help" aria-labelledby="help-title">
               <h2 id="help-title">What I Can Help With</h2>
               <p>Functional, exploratory and regression testing, gameplay and progression issues, onboarding, accessibility, and reproducible bug reports with supporting evidence.</p>
               <a href="https://kelinacowellqa.github.io/freelance-game-qa-services.html">Explore my full Game QA services and pricing</a>
             </section>
 
-            <section aria-labelledby="routes-title">
+            <section class="contact-routes" aria-labelledby="routes-title">
               <h2 id="routes-title">Explore My Game QA Work</h2>
               <ul>
                 <li><a href="https://kelinacowellqa.github.io/Game-QA-Portfolio.html">QA Portfolio</a> – project experience, work samples and developer feedback</li>
@@ -275,7 +281,6 @@ hr{
                 <li><a href="https://kelinacowellqa.github.io/Manual-QA-Portfolio-Kelina-Cowell/education/">Education &amp; Professional Development</a> – qualifications, training and mentorship</li>
               </ul>
             </section>
-          </div>
 
           <aside class="contact-side" aria-hidden="true">
             <img src="../assets/img/kelina-cowell-qa-tester-goodbye-hello.png" alt="" loading="lazy" decoding="async">
