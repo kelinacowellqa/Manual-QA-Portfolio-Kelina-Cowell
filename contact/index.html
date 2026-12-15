@@ -51,8 +51,8 @@
 }
 .contact-copy,.contact-support{min-width:0;}
 .contact-copy{display:flex;flex-direction:column;}
-.contact-routes ul{margin-bottom:0;}
-.contact-routes li:last-child{margin-bottom:0;}
+.contact-grid .contact-routes ul{margin-bottom:0!important;}
+.contact-grid .contact-routes li:last-child{margin-bottom:0!important;}
 .contact-support{display:flex;flex-direction:column;}
 .contact-side{
   flex:1 1 0;
@@ -62,12 +62,12 @@
 }
 .contact-side img{
   position:absolute;
-  bottom:0;
+  bottom:7px;
   left:50%;
   transform:translateX(-50%);
   width:100%;
   max-width:420px;
-  height:100%;
+  height:calc(100% - 7px);
   display:block;
   object-fit:contain;
   object-position:center bottom;
