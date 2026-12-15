@@ -67,6 +67,7 @@
   .credential-heading h2, .credential-heading h3 { margin:0 0 6px !important; font-size:clamp(1.15rem, 2.5vw, 1.4rem); line-height:1.35; }
   .credential-date { color:var(--muted); font-size:0.92rem; font-weight:600; margin:0 !important; }
   .credential-badge { display:block; width:100px; height:auto; object-fit:contain; flex-shrink:0; }
+  .credential-badge-wide { width:148px; border-radius:7px; }
   .featured-credential { border-color:rgba(0,255,240,.45); }
   .applied-in { border-left:3px solid var(--teal); padding:8px 13px; background:rgba(0,255,240,.035); }
   .applied-in a { text-decoration:underline; text-underline-offset:3px; }
@@ -80,6 +81,7 @@
     .education-card { padding:16px; }
     .credential-heading { gap:12px; }
     .credential-badge { width:72px; }
+    .credential-badge-wide { width:108px; }
     .education-card .cta-row .cta-btn { margin:0; width:auto; }
   }
   @media(prefers-reduced-motion:reduce) {
@@ -200,7 +202,7 @@
   </ul>
 </section>
     <section class="project-block education-card" aria-labelledby="game-academy">
-  <div class="credential-heading"><div><h2 id="game-academy">Game Academy Bootcamp: Games Industry Skills Programme</h2>
+  <div class="credential-heading"><img class="credential-badge credential-badge-wide" src="../assets/img/game-academy-logo.png" alt="Game Academy – Beyond Gaming logo" width="322" height="147" loading="lazy" decoding="async"><div><h2 id="game-academy">Game Academy Bootcamp: Games Industry Skills Programme</h2>
   <p class="credential-date">September–October 2025</p></div></div>
   <p><strong>Provider:</strong> <a href="https://www.gameacademy.co/" target="_blank" rel="noopener">Game Academy</a></p>
 
