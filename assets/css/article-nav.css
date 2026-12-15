@@ -33,3 +33,23 @@ p.article-back-link > a:focus-visible{outline:2px solid #66fff7;outline-offset:3
 }
 @media print{nav.article-site-nav,p.article-back-link{display:none!important;}}
 @media(prefers-reduced-motion:reduce){nav.article-site-nav > a.cta-btn{transition:none;}}
+
+/* Same portfolio branding above every article's primary navigation. */
+.article-site-banner{
+  box-sizing:border-box; width:100%; max-width:1100px;
+  margin:30px auto 20px; padding:0 18px; text-align:center;
+}
+.article-site-banner img{
+  display:block; width:100%; height:auto; aspect-ratio:4/1;
+  margin:0 auto; border-radius:16px;
+  animation:articleBannerPulse 4s ease-in-out infinite;
+}
+@keyframes articleBannerPulse{
+  0%,100%{filter:drop-shadow(0 0 0 rgba(15,181,201,0)) brightness(1);}
+  50%{filter:drop-shadow(0 0 34px rgba(15,181,201,.75)) brightness(1.06) saturate(1.04);}
+}
+@media(max-width:760px){
+  .article-site-banner{margin:20px auto 16px;padding:0 8px;}
+}
+@media(prefers-reduced-motion:reduce){.article-site-banner img{animation:none!important;filter:none!important;}}
+@media print{.article-site-banner{display:none!important;}}
